@@ -1,0 +1,448 @@
+2026-06-26 10:25:17.772 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 14872 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 10:25:17.781 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 10:25:17.782 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 10:25:19.025 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 10:25:19.039 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:25:19.041 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 10:25:19.041 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 10:25:19.106 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 10:25:19.106 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1274 ms
+2026-06-26 10:25:19.163 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 10:25:19.614 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 10:25:21.075 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 10:25:21.224 [main] WARN  org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: bce7fff2-6877-4e90-9e80-050fb9391401
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-26 10:25:21.249 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 10:25:21.744 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Starting...
+2026-06-26 10:25:21.745 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7ca0b05e]]
+2026-06-26 10:25:21.746 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Started.
+2026-06-26 10:25:21.746 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:25:21.765 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-26 10:25:21.771 [main] INFO  mpp.server.ServerApp - Started ServerApp in 4.395 seconds (process running for 5.551)
+2026-06-26 10:25:21.838 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=alice
+2026-06-26 10:25:22.019 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 10:25:22.020 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-26 10:25:22.021 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-26 10:25:22.360 [main] INFO  mpp.server.DataInitializer - Created test player: alice
+2026-06-26 10:25:22.360 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bob
+2026-06-26 10:25:22.367 [main] INFO  mpp.server.DataInitializer - Created test player: bob
+2026-06-26 10:25:22.367 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bil
+2026-06-26 10:25:22.368 [main] INFO  mpp.server.DataInitializer - Created test player: bil
+2026-06-26 10:25:22.368 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=tom
+2026-06-26 10:25:22.369 [main] INFO  mpp.server.DataInitializer - Created test player: tom
+2026-06-26 10:25:34.996 [SpringContextShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-26 10:25:35.008 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-26 10:25:35.012 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopping...
+2026-06-26 10:25:35.012 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@7ca0b05e]]
+2026-06-26 10:25:35.012 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopped.
+2026-06-26 10:25:37.876 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 36948 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 10:25:37.884 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 10:25:37.885 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 10:25:39.324 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 10:25:39.341 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:25:39.344 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 10:25:39.344 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 10:25:39.413 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 10:25:39.413 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1483 ms
+2026-06-26 10:25:39.470 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 10:25:39.911 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 10:25:41.400 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 10:25:41.544 [main] WARN  org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: 316c1196-0f99-4b9c-9228-3cbd13c5d2b3
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-26 10:25:41.570 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 10:25:42.078 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Starting...
+2026-06-26 10:25:42.079 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@3d0f4ac4]]
+2026-06-26 10:25:42.080 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Started.
+2026-06-26 10:25:42.080 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:25:42.103 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-26 10:25:42.109 [main] INFO  mpp.server.ServerApp - Started ServerApp in 4.667 seconds (process running for 5.805)
+2026-06-26 10:25:42.186 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=alice
+2026-06-26 10:25:42.268 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 10:25:42.269 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-26 10:25:42.270 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-26 10:25:42.716 [main] INFO  mpp.server.DataInitializer - Created test player: alice
+2026-06-26 10:25:42.716 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bob
+2026-06-26 10:25:42.724 [main] INFO  mpp.server.DataInitializer - Created test player: bob
+2026-06-26 10:25:42.724 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bil
+2026-06-26 10:25:42.725 [main] INFO  mpp.server.DataInitializer - Created test player: bil
+2026-06-26 10:25:42.725 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=tom
+2026-06-26 10:25:42.725 [main] INFO  mpp.server.DataInitializer - Created test player: tom
+2026-06-26 10:26:42.082 [MessageBroker-6] INFO  org.springframework.web.socket.config.WebSocketMessageBrokerStats - WebSocketSession[1 current WS(1)-HttpStream(0)-HttpPoll(0), 1 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(1)-CONNECTED(1)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 9, active threads = 0, queued tasks = 0, completed tasks = 9], outboundChannel[pool size = 1, active threads = 0, queued tasks = 0, completed tasks = 1], sockJsScheduler[pool size = 12, active threads = 1, queued tasks = 2, completed tasks = 14]
+2026-06-26 10:32:36.193 [SpringContextShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-26 10:32:36.206 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-26 10:32:36.209 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopping...
+2026-06-26 10:32:36.210 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@3d0f4ac4]]
+2026-06-26 10:32:36.210 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopped.
+2026-06-26 10:32:41.843 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 35720 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 10:32:41.852 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 10:32:41.853 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 10:32:43.052 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 10:32:43.066 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:32:43.068 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 10:32:43.068 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 10:32:43.139 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 10:32:43.139 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1241 ms
+2026-06-26 10:32:43.202 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 10:32:43.604 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 10:32:45.375 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 10:32:45.678 [main] WARN  org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: dc19374a-b422-4b65-96a0-56f02d3c4280
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-26 10:32:45.707 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 10:32:46.497 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Starting...
+2026-06-26 10:32:46.498 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@dd3e1e3]]
+2026-06-26 10:32:46.501 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Started.
+2026-06-26 10:32:46.502 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:32:46.560 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-26 10:32:46.608 [main] INFO  mpp.server.ServerApp - Started ServerApp in 5.184 seconds (process running for 6.32)
+2026-06-26 10:32:46.842 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=alice
+2026-06-26 10:32:47.609 [main] INFO  mpp.server.DataInitializer - Created test player: alice
+2026-06-26 10:32:47.609 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bob
+2026-06-26 10:32:47.618 [main] INFO  mpp.server.DataInitializer - Created test player: bob
+2026-06-26 10:32:47.619 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bil
+2026-06-26 10:32:47.619 [main] INFO  mpp.server.DataInitializer - Created test player: bil
+2026-06-26 10:32:47.620 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=tom
+2026-06-26 10:32:47.620 [main] INFO  mpp.server.DataInitializer - Created test player: tom
+2026-06-26 10:32:48.647 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 10:32:48.648 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-26 10:32:48.649 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-26 10:32:49.026 [http-nio-8080-exec-2] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:32:54.679 [SpringContextShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-26 10:32:54.691 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-26 10:32:54.695 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:32:54.695 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopping...
+2026-06-26 10:32:54.696 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@dd3e1e3]]
+2026-06-26 10:32:54.696 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopped.
+2026-06-26 10:32:59.604 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 19300 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 10:32:59.614 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 10:32:59.616 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 10:33:00.903 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 10:33:00.919 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:33:00.921 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 10:33:00.921 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 10:33:00.987 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 10:33:00.988 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1319 ms
+2026-06-26 10:33:01.043 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 10:33:01.395 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 10:33:03.174 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 10:33:03.448 [main] WARN  org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d4f677d3-4c7c-45ea-b265-064d16296637
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-26 10:33:03.478 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 10:33:04.027 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Starting...
+2026-06-26 10:33:04.027 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@5692863]]
+2026-06-26 10:33:04.028 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Started.
+2026-06-26 10:33:04.029 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-26 10:33:04.048 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-26 10:33:04.054 [main] INFO  mpp.server.ServerApp - Started ServerApp in 4.902 seconds (process running for 5.997)
+2026-06-26 10:33:04.108 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=alice
+2026-06-26 10:33:04.612 [main] INFO  mpp.server.DataInitializer - Created test player: alice
+2026-06-26 10:33:04.612 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bob
+2026-06-26 10:33:04.622 [main] INFO  mpp.server.DataInitializer - Created test player: bob
+2026-06-26 10:33:04.622 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bil
+2026-06-26 10:33:04.623 [main] INFO  mpp.server.DataInitializer - Created test player: bil
+2026-06-26 10:33:04.623 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=tom
+2026-06-26 10:33:04.624 [main] INFO  mpp.server.DataInitializer - Created test player: tom
+2026-06-26 10:33:07.125 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 10:33:07.125 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-26 10:33:07.126 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-26 10:33:07.393 [http-nio-8080-exec-2] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:33:11.247 [http-nio-8080-exec-5] INFO  mpp.server.rest.GameController - Create game request from: alice
+2026-06-26 10:33:11.262 [http-nio-8080-exec-5] INFO  mpp.server.service.GameService - Game created: id=1, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 10:33:16.255 [http-nio-8080-exec-1] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:33:19.398 [http-nio-8080-exec-7] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:33:20.149 [http-nio-8080-exec-9] INFO  mpp.server.rest.GameController - Create game request from: alice
+2026-06-26 10:33:20.151 [http-nio-8080-exec-9] INFO  mpp.server.service.GameService - Game created: id=2, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 10:34:04.034 [MessageBroker-9] INFO  org.springframework.web.socket.config.WebSocketMessageBrokerStats - WebSocketSession[1 current WS(1)-HttpStream(0)-HttpPoll(0), 2 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(2)-CONNECTED(2)-DISCONNECT(1)], stompBrokerRelay[null], inboundChannel[pool size = 24, active threads = 0, queued tasks = 0, completed tasks = 30], outboundChannel[pool size = 4, active threads = 0, queued tasks = 0, completed tasks = 4], sockJsScheduler[pool size = 12, active threads = 1, queued tasks = 2, completed tasks = 13]
+2026-06-26 10:34:35.698 [http-nio-8080-exec-4] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:34:35.895 [http-nio-8080-exec-6] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:36:14.162 [http-nio-8080-exec-10] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:36:14.510 [http-nio-8080-exec-3] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:36:16.729 [http-nio-8080-exec-5] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:36:16.900 [http-nio-8080-exec-8] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:36:20.259 [http-nio-8080-exec-1] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:36:27.133 [http-nio-8080-exec-4] INFO  mpp.server.rest.GameController - Create game request from: alice
+2026-06-26 10:36:27.136 [http-nio-8080-exec-4] INFO  mpp.server.service.GameService - Game created: id=3, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 10:41:32.051 [http-nio-8080-exec-1] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 10:58:40.732 [SpringContextShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-26 10:58:40.746 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-26 10:58:40.750 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 10:58:40.751 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopping...
+2026-06-26 10:58:40.751 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@5692863]]
+2026-06-26 10:58:40.751 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopped.
+2026-06-26 11:05:48.320 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 16644 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 11:05:48.330 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 11:05:48.331 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 11:05:49.755 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 11:05:49.773 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 11:05:49.775 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 11:05:49.775 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 11:05:49.848 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 11:05:49.848 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1458 ms
+2026-06-26 11:05:49.917 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 11:05:50.318 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 11:05:52.281 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 11:05:52.470 [main] WARN  org.springframework.boot.web.servlet.context.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'webSocketEventListener' defined in file [C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main\mpp\server\config\WebSocketEventListener.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mainService': Injection of autowired dependencies failed
+2026-06-26 11:05:52.544 [main] INFO  org.apache.catalina.core.StandardService - Stopping service [Tomcat]
+2026-06-26 11:05:52.557 [main] INFO  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-26 11:05:52.585 [main] ERROR org.springframework.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'webSocketEventListener' defined in file [C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main\mpp\server\config\WebSocketEventListener.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'mainService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1377) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1214) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:563) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:336) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:289) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:334) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1122) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1093) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1030) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987) ~[spring-context-6.2.1.jar:6.2.1]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.1.jar:6.2.1]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.4.1.jar:3.4.1]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) [spring-boot-3.4.1.jar:3.4.1]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) [spring-boot-3.4.1.jar:3.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) [spring-boot-3.4.1.jar:3.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) [spring-boot-3.4.1.jar:3.4.1]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) [spring-boot-3.4.1.jar:3.4.1]
+	at mpp.server.ServerApp.main(ServerApp.java:12) [main/:?]
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'mainService': Injection of autowired dependencies failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:515) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1441) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:336) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:289) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:334) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1573) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1519) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.1.jar:6.2.1]
+	... 21 more
+Caused by: org.springframework.util.PlaceholderResolutionException: Could not resolve placeholder 'app.players' in value "${app.players}"
+	at org.springframework.util.PlaceholderResolutionException.withValue(PlaceholderResolutionException.java:81) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.util.PlaceholderParser$ParsedValue.resolve(PlaceholderParser.java:416) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.util.PlaceholderParser.replacePlaceholders(PlaceholderParser.java:128) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.util.PropertyPlaceholderHelper.parseStringValue(PropertyPlaceholderHelper.java:118) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.util.PropertyPlaceholderHelper.replacePlaceholders(PropertyPlaceholderHelper.java:114) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.core.env.AbstractPropertyResolver.doResolvePlaceholders(AbstractPropertyResolver.java:255) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.core.env.AbstractPropertyResolver.resolveRequiredPlaceholders(AbstractPropertyResolver.java:226) ~[spring-core-6.2.1.jar:6.2.1]
+	at org.springframework.context.support.PropertySourcesPlaceholderConfigurer.lambda$processProperties$0(PropertySourcesPlaceholderConfigurer.java:201) ~[spring-context-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.resolveEmbeddedValue(AbstractBeanFactory.java:963) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1541) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1519) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.resolveFieldValue(AutowiredAnnotationBeanPostProcessor.java:785) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor$AutowiredFieldElement.inject(AutowiredAnnotationBeanPostProcessor.java:768) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.annotation.InjectionMetadata.inject(InjectionMetadata.java:146) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.postProcessProperties(AutowiredAnnotationBeanPostProcessor.java:509) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.populateBean(AbstractAutowireCapableBeanFactory.java:1441) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:600) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:336) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:289) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:334) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:199) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1573) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1519) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.1.jar:6.2.1]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.1.jar:6.2.1]
+	... 21 more
+2026-06-26 11:06:52.083 [main] INFO  mpp.server.ServerApp - Starting ServerApp using Java 21.0.9 with PID 32800 (C:\Users\lupse\Desktop\mpp-pregatire\SbBili\Server\build\classes\java\main started by lupse in C:\Users\lupse\Desktop\mpp-pregatire\SbBili)
+2026-06-26 11:06:52.092 [main] DEBUG mpp.server.ServerApp - Running with Spring Boot v3.4.1, Spring v6.2.1
+2026-06-26 11:06:52.093 [main] INFO  mpp.server.ServerApp - No active profile set, falling back to 1 default profile: "default"
+2026-06-26 11:06:53.397 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-26 11:06:53.410 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-26 11:06:53.412 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-26 11:06:53.413 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-06-26 11:06:53.481 [main] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-06-26 11:06:53.482 [main] INFO  org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1338 ms
+2026-06-26 11:06:53.542 [main] DEBUG mpp.server.security.JwtCookieFilter - Filter 'jwtCookieFilter' configured for use
+2026-06-26 11:06:53.934 [main] WARN  org.hibernate.orm.connections.pooling - HHH10001002: Using built-in connection pool (not intended for production use)
+2026-06-26 11:06:55.861 [main] INFO  mpp.repository.HibernateUtils - SessionFactory created successfully
+2026-06-26 11:06:56.147 [main] WARN  org.springframework.boot.autoconfigure.security.servlet.UserDetailsServiceAutoConfiguration - 
+
+Using generated security password: d25b05bc-cc56-4e2f-b71c-3c76462bfce6
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-26 11:06:56.177 [main] INFO  org.springframework.security.config.annotation.authentication.configuration.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-26 11:06:56.722 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Starting...
+2026-06-26 11:06:56.722 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@37f0fb02]]
+2026-06-26 11:06:56.723 [main] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Started.
+2026-06-26 11:06:56.724 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-26 11:06:56.744 [main] INFO  org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-26 11:06:56.749 [main] INFO  mpp.server.ServerApp - Started ServerApp in 5.108 seconds (process running for 6.227)
+2026-06-26 11:06:56.819 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=alice
+2026-06-26 11:06:56.847 [http-nio-8080-exec-1] INFO  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-26 11:06:56.847 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-26 11:06:56.848 [http-nio-8080-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-06-26 11:06:57.214 [http-nio-8080-exec-2] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 11:06:57.392 [main] INFO  mpp.server.DataInitializer - Created test player: alice
+2026-06-26 11:06:57.392 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bob
+2026-06-26 11:06:57.398 [main] INFO  mpp.server.DataInitializer - Created test player: bob
+2026-06-26 11:06:57.398 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=bil
+2026-06-26 11:06:57.399 [main] INFO  mpp.server.DataInitializer - Created test player: bil
+2026-06-26 11:06:57.399 [main] DEBUG mpp.repository.impl.PlayerHibernateRepo - Finding player by username=tom
+2026-06-26 11:06:57.400 [main] INFO  mpp.server.DataInitializer - Created test player: tom
+2026-06-26 11:07:09.698 [http-nio-8080-exec-6] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 11:07:40.705 [http-nio-8080-exec-8] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 11:07:40.926 [http-nio-8080-exec-1] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 11:07:41.835 [http-nio-8080-exec-3] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 11:07:41.984 [http-nio-8080-exec-6] INFO  mpp.server.service.MainService - WebSocket connected: alias=alice
+2026-06-26 11:07:46.465 [http-nio-8080-exec-1] INFO  mpp.server.rest.GameController - Create game request from: alice
+2026-06-26 11:07:46.478 [http-nio-8080-exec-1] INFO  mpp.server.service.GameService - Game created: id=1, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 11:07:55.915 [http-nio-8080-exec-8] INFO  mpp.server.service.MainService - WebSocket connected: alias=bil
+2026-06-26 11:07:56.720 [MessageBroker-1] INFO  org.springframework.web.socket.config.WebSocketMessageBrokerStats - WebSocketSession[3 current WS(3)-HttpStream(0)-HttpPoll(0), 5 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(5)-CONNECTED(5)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 24, active threads = 0, queued tasks = 0, completed tasks = 51], outboundChannel[pool size = 7, active threads = 0, queued tasks = 0, completed tasks = 7], sockJsScheduler[pool size = 12, active threads = 1, queued tasks = 4, completed tasks = 15]
+2026-06-26 11:07:56.795 [http-nio-8080-exec-1] INFO  mpp.server.rest.GameController - Create game request from: bil
+2026-06-26 11:07:56.798 [http-nio-8080-exec-1] INFO  mpp.server.service.GameService - Game created: id=2, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 11:08:17.269 [http-nio-8080-exec-9] INFO  mpp.server.service.MainService - WebSocket connected: alias=bob
+2026-06-26 11:08:19.722 [http-nio-8080-exec-1] DEBUG mpp.repository.impl.GameHibernateRepo - Finding games by status=WAITING
+2026-06-26 11:08:19.771 [http-nio-8080-exec-1] ERROR mpp.server.exception.GlobalExceptionHandler - Unhandled exception
+org.hibernate.LazyInitializationException: failed to lazily initialize a collection of role: mpp.model.Game.players: could not initialize proxy - no Session
+	at org.hibernate.collection.spi.AbstractPersistentCollection.throwLazyInitializationException(AbstractPersistentCollection.java:635) ~[hibernate-core-6.6.4.Final.jar:6.6.4.Final]
+	at org.hibernate.collection.spi.AbstractPersistentCollection.withTemporarySessionIfNeeded(AbstractPersistentCollection.java:219) ~[hibernate-core-6.6.4.Final.jar:6.6.4.Final]
+	at org.hibernate.collection.spi.AbstractPersistentCollection.readSize(AbstractPersistentCollection.java:150) ~[hibernate-core-6.6.4.Final.jar:6.6.4.Final]
+	at org.hibernate.collection.spi.PersistentBag.size(PersistentBag.java:353) ~[hibernate-core-6.6.4.Final.jar:6.6.4.Final]
+	at mpp.server.rest.GameController.lambda$getWaitingGames$0(GameController.java:61) ~[main/:?]
+	at java.base/java.util.stream.ReferencePipeline$3$1.accept(ReferencePipeline.java:197) ~[?:?]
+	at java.base/java.util.ArrayList$ArrayListSpliterator.forEachRemaining(ArrayList.java:1708) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.copyInto(AbstractPipeline.java:509) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.wrapAndCopyInto(AbstractPipeline.java:499) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.evaluate(AbstractPipeline.java:575) ~[?:?]
+	at java.base/java.util.stream.AbstractPipeline.evaluateToArrayNode(AbstractPipeline.java:260) ~[?:?]
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:616) ~[?:?]
+	at java.base/java.util.stream.ReferencePipeline.toArray(ReferencePipeline.java:622) ~[?:?]
+	at java.base/java.util.stream.ReferencePipeline.toList(ReferencePipeline.java:627) ~[?:?]
+	at mpp.server.rest.GameController.getWaitingGames(GameController.java:62) ~[main/:?]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[?:?]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:257) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.34.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.34.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:110) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:365) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at mpp.server.security.JwtCookieFilter.doFilterInternal(JwtCookieFilter.java:39) ~[main/:?]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.web.FilterChainProxy$VirtualFilterChain.doFilter(FilterChainProxy.java:374) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191) ~[spring-security-web-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243) ~[spring-webmvc-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238) ~[spring-security-config-6.4.2.jar:6.4.2]
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.1.jar:6.2.1]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.34.jar:10.1.34]
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?]
+2026-06-26 11:08:20.271 [http-nio-8080-exec-3] INFO  mpp.server.rest.GameController - Create game request from: bob
+2026-06-26 11:08:20.274 [http-nio-8080-exec-3] INFO  mpp.server.service.GameService - Game created: id=3, boardSize=4, totalRounds=3, maxAttempts=null
+2026-06-26 11:10:43.912 [SpringContextShutdownHook] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-26 11:10:43.929 [tomcat-shutdown] INFO  org.springframework.boot.web.embedded.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-06-26 11:10:43.933 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 11:10:43.934 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=bob
+2026-06-26 11:10:43.936 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=alice
+2026-06-26 11:10:43.937 [SpringContextShutdownHook] INFO  mpp.server.service.MainService - WebSocket disconnected: alias=bil
+2026-06-26 11:10:43.937 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopping...
+2026-06-26 11:10:43.938 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - BrokerAvailabilityEvent[available=false, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@37f0fb02]]
+2026-06-26 11:10:43.938 [SpringContextShutdownHook] INFO  org.springframework.messaging.simp.broker.SimpleBrokerMessageHandler - Stopped.

@@ -1,0 +1,4 @@
+rootProject.name = 'FullRestTemplate'
+include 'Model'
+include 'Repository'
+include 'Server'

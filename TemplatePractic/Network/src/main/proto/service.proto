@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+option java_package = "mpp.network.proto";
+option java_multiple_files = true;
+
+// Rename service and messages per exam problem
+service AppService {
+
+  // Server-streaming: client subscribes, server pushes updates (login/notifications)
+  rpc subscribe(LoginRequest) returns (stream ServerResponse);
+
+  // Unary: client sends an action, server acknowledges
+  rpc sendAction(ActionRequest) returns (Ack);
+}
+
+// --- Requests ---
+
+message LoginRequest {
+  string username = 1;
+  string password = 2;
+}
+
+message ActionRequest {
+  string type = 1;              // e.g. "SUBMIT_POSITIONS", "SUBMIT_GUESS"
+  repeated string params = 2;  // flexible: add whatever params the exam needs
+}
+
+// --- Responses ---
+
+message Ack {
+  bool success = 1;
+  string message = 2;
+}
+
+// Main push message from server to all clients — adapt fields per exam
+message ServerResponse {
+  string type = 1;             // e.g. "GAME_START", "ROUND_RESULT", "FINAL_RANKING"
+  repeated string payload = 2; // serialized data (JSON string or key=value pairs)
+  bool error = 3;
+  string errorMessage = 4;
+}

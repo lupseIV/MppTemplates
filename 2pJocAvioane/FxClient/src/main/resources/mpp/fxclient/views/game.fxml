@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="mpp.fxclient.controller.GameController"
+      alignment="CENTER" spacing="14" prefWidth="720" prefHeight="540"
+      style="-fx-padding: 24; -fx-background-color: #fafafa;">
+
+    <!-- Status and opponent info -->
+    <Label fx:id="statusLabel" text="Enter your airplane position and click Start"
+           style="-fx-font-size: 15px; -fx-font-weight: bold;"/>
+    <Label fx:id="opponentLabel" text="" style="-fx-font-size: 13px; -fx-text-fill: #555;"/>
+
+    <!-- Setup panel: shown before game starts -->
+    <HBox fx:id="setupPanel" alignment="CENTER" spacing="10">
+        <Label text="Row (0-2):"/>
+        <TextField fx:id="rowField" maxWidth="50" promptText="0-2"/>
+        <Label text="Col (0-2):"/>
+        <TextField fx:id="colField" maxWidth="50" promptText="0-2"/>
+        <Button text="▶ Start" onAction="#onStart"
+                style="-fx-background-color: #4CAF50; -fx-text-fill: white; -fx-font-size: 13px;"/>
+    </HBox>
+
+    <!-- Boards: shown after game starts -->
+    <HBox fx:id="boardsPanel" visible="false" managed="false"
+          alignment="CENTER" spacing="60">
+
+        <VBox alignment="CENTER" spacing="8">
+            <Label text="My Board" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <GridPane fx:id="myBoardGrid" hgap="4" vgap="4" alignment="CENTER"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="8">
+            <Label text="Opponent's Board" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+            <GridPane fx:id="opponentBoardGrid" hgap="4" vgap="4" alignment="CENTER"/>
+        </VBox>
+    </HBox>
+
+</VBox>

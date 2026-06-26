@@ -1,0 +1,4 @@
+rootProject.name = '2pJocAvioaneFullRest'
+include 'Model'
+include 'Repository'
+include 'Server'

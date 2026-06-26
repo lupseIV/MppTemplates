@@ -1,0 +1,6 @@
+<form (ngSubmit)="onLogin()">
+    <input [(ngModel)]="username" name="u" placeholder="Username" required />
+    <input [(ngModel)]="password" name="p" type="password" placeholder="Password" required />
+    <button type="submit" [disabled]="api.loading()">Login</button>
+    @if (api.error()) { <p style="color:red">{{ api.error() }}</p> }
+</form>`
